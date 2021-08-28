@@ -21,5 +21,21 @@ Once the content to be presented is decided, we can start structuring the way it
 
 For example content related to weather description and weather elaboration can be generated in chunks by the content determination system whereas the document structuring module would tell the system to structure in a way that description comes first and then elaboration.
 
+**Lexicalization**
+LEXICALISATION is the problem of choosing the content words - nouns, verbs, adjectives, and adverbs - that are required in order to express the content selected by the content determination system. Lexicalization depends largely on context. In systems where the content does not depend on user is relatively simpler than one where content varies by user.
 
- 
+**Referring Expression Generation**
+REFERRING EXPRESSION GENERATION is concerned with how we produce a description of an entity in a given context. Any single entity can be expressed in multiple ways and one has to think about the right way in terms of the context in which the entity is being described.
+
+**Aggregation**
+Appropriate use of aggregation can significantly enhance the fluency and readability of a text. For example consider the following sentences : 
+1. I live in Bangalore. 
+2. Bangalore has good climate. 
+3. Bangalore is IT Capital. 
+4. Bangalore has many job opportunities. 
+
+These can be aggregated into following sentences for better readability:
+I live in Bangalore which is a city with good climate. Bangalore is also the IT capital of India and has many job opportunities.
+
+**Linguistic Realization**
+Linguistic Realization is the process of applying morphological rules to words to make them coherently sounding sentences. For eg: 
