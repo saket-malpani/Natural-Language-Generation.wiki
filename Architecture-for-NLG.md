@@ -38,4 +38,7 @@ These can be aggregated into following sentences for better readability:
 I live in Bangalore which is a city with good climate. Bangalore is also the IT capital of India and has many job opportunities.
 
 **Linguistic Realization**
-Linguistic Realization is the process of applying morphological rules to words to make them coherently sounding sentences. For eg: 
+Linguistic Realization is the process of applying morphological rules to words to make them coherently sounding sentences. What this would mean in the context of other parts is that if the earlier processes have determined that the content to be generated is about a particular rain spell by describing the duration of that spell and its beginning and end; the linguistic realisation process may decide to realise this information via the following
+sentence - "It rained for eight days from the 1 lth to the 18th". Here, the syntactic component of the realiser has decided to add the function words
+for, from, and to to mark those parts of the sentence which specify the duration, beginning, and end of the spell in question; and the morphological component has produced the past tense form rained from the root form **rain**, and the plural nominal form days of the root word **day**.
+ 
