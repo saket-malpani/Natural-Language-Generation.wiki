@@ -14,5 +14,12 @@ Content determination is the task of identifying the right content to be represe
 3. Constraints - Constraints play an important role in defining what information is included. eg: one might want a rainfall element in text only if rainfall crosses a particular threshold or one might constrain the length of paragraph and chose only most relevant text that can fit !
 4. Data - Underlying data will play a big role in what information can be represented
 
+**Document Structuring**
+Once the content to be presented is decided, we can start structuring the way it ought to be presented. This is a hierarchical decision making process wherein the constituents of the tree can be defined in two ways:
+1. What the information is about. Eg: information on rainfall may be followed by information on temperature
+2. Information may be presented in ways that indicate the particular DISCOURSE RELATIONS that hold between elements of the text. For example, a text might characterise the month's temperature in rather general terms and then go on to elaborate on this general characterisation in some detail. We can then think of the second part of the text as being related to the first by means of a discourse relation of **Elaboration**.
+
+For example content related to weather description and weather elaboration can be generated in chunks by the content determination system whereas the document structuring module would tell the system to structure in a way that description comes first and then elaboration.
+
 
  
