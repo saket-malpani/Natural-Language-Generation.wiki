@@ -8,5 +8,34 @@ From this we can build the following structure to the weather information
 
 <img width="505" alt="Document plan for weather" src="https://user-images.githubusercontent.com/37473989/131249272-abb136ce-b8a6-4224-b7dc-c856bf07e710.PNG">
 
+The above diagram shows the components of the structure needed. The tree starts with Time Span being the primary component. There are two types of time span that are generally encountered
+1. Conventional - Summarizes the entire week, month or year
+2. Ad-Hoc - Summarizes spells of few days within the month that interest us
+A user might want to inform or compare the weather attributes. If we are informing then details like total, average, minimum and maximum are generally used. If we want to compare we need to refer to another dataset called Generic dataset in the data. This has various attributes like Total, Average, Min. and Max for the year as well as a running totals and averages for last few years so that we can compare across timelines. Once we have defined the content we need to decide on how to represent the information. As shown in the figure there are multiple ways to represent the same information like numeric value, superlatives or binary information. 
+
+**Defining Messages**
+
+Looking at past reports, we understood that there are few classes of messages being shared
+1. Standard messages
+    * MonthlyRainfallMessage
+    * MonthlyTemperatureMessage
+    * TotalRainSofarMessage
+    * MonthlyRainyDaysSoFarMessage
+    * Avg.MonthlySunshineHoursMessage
+    * MaxSunshineHourDatesMessage
+    * MinSunshineHourDatesMessage
+2. Significant Event Messages
+    * RainSpellMsg
+    * TemperatureSpellMsg
+    * SunshineSpellMsg
+    * RainEventMsg
+    * TemperatureEventMsg
+    * SunshineEventMsg
+
+To communicate information about a month, for example, we would first figure out if the month is a normal month or deviates significantly from the norm (decided based on business understanding). We then look into specific events and understand which event is significant and include it into the message corpus. It is then the role of the linguistic processing stage to determine how this gets mapped into lexical elements or phrases such as well above average. This can be done easily by mapping different temperature intervals to specific situations like **Above 40** would be **extremely hot**. 
 
 
+**Domain modelling**
+One of the ways to create domain model is to analyze the corpus of text sent earlier and combine it with analysis from different experts to ensure everything is covered in correct manner. Usual steps in this kind of modelling are 
+1. Select a sample of text from text corpus (ideally representative of entire corpus)
+2. Break it down into consituents
