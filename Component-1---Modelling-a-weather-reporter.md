@@ -36,6 +36,9 @@ To communicate information about a month, for example, we would first figure out
 
 
 **Domain modelling**
-One of the ways to create domain model is to analyze the corpus of text sent earlier and combine it with analysis from different experts to ensure everything is covered in correct manner. Usual steps in this kind of modelling are 
-1. Select a sample of text from text corpus (ideally representative of entire corpus)
-2. Break it down into consituents
+One of the ways to create domain model is to analyze the corpus of text sent earlier and combine it with analysis from different experts to ensure everything is covered in correct manner. Usual steps in this kind of modelling can be represented as below
+
+![image](https://user-images.githubusercontent.com/37473989/131250405-fdead984-a8db-40ac-87b2-6f6a61895f23.png)
+
+A sample of the text is chosen which is a good representation of the text corpus. This text is then split into sentences and each sentence into its constituents. We then group the constituents into classes and then build a domain model which represents the underlying structure of the class.
+
