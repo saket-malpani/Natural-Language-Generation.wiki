@@ -6,5 +6,7 @@ To conceptualize the structure of the document the best way is to start with the
 
 From this we can build the following structure to the weather information
 
+<img width="505" alt="Document plan for weather" src="https://user-images.githubusercontent.com/37473989/131249272-abb136ce-b8a6-4224-b7dc-c856bf07e710.PNG">
+
 
 
